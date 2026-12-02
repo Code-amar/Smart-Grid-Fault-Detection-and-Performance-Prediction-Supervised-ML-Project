@@ -1,5 +1,3 @@
-# Smart-Grid-Fault-Detection-and-Performance-Prediction-Supervised-ML-Project
-
 # Smart Grid Analytics: Fault Detection & Energy Efficiency Prediction
 
 **An End-to-End Supervised Machine Learning Project**
